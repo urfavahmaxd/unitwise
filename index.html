@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitWise | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">⚡ Unit<span>Wise</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="appliances.html">Appliances</a>
+      <a href="tips.html">Tips &amp; Bill Guide</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <button class="theme-btn" id="themeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>Know your bill <span>before</span> it arrives.</h1>
+        <p>Add the appliances in your home, see how many units you use in a month and get a warning before you cross the 200 unit limit.</p>
+        <a href="calculator.html" class="btn">Open Calculator</a>
+      </div>
+
+      <div class="quick-box">
+        <h3>Quick Estimate</h3>
+        <p class="note" style="margin:0 0 15px">Change the values and the result updates instantly.</p>
+
+        <div class="form-group">
+          <label for="fans">Ceiling fans (running 12 hours a day)</label>
+          <input type="number" id="fans" value="3" min="0">
+        </div>
+        <div class="form-group">
+          <label for="lights">LED bulbs (running 8 hours a day)</label>
+          <input type="number" id="lights" value="5" min="0">
+        </div>
+        <div class="form-group">
+          <label for="acHours">AC hours per day</label>
+          <input type="number" id="acHours" value="2" min="0" max="24">
+        </div>
+
+        <div class="quick-result">
+          <span>Estimated monthly units</span>
+          <strong id="quickUnits">0</strong>
+          <span id="quickBill">Approx bill: Rs 0</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>How it works</h2>
+        <p>Three simple steps to control your electricity bill</p>
+      </div>
+      <div class="row">
+        <div class="card step">
+          <div class="num">1</div>
+          <h3>Add appliances</h3>
+          <p>Pick the appliances you use and enter how many hours they run every day.</p>
+        </div>
+        <div class="card step">
+          <div class="num">2</div>
+          <h3>See your units</h3>
+          <p>UnitWise works out your monthly units and an approximate bill right away.</p>
+        </div>
+        <div class="card step">
+          <div class="num">3</div>
+          <h3>Stay under the limit</h3>
+          <p>Get a warning near 200 units and a tip on which appliance to cut down.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>⚡ Unit<span>Wise</span> | Web Engineering Project, UCP | Mian Ahmad Nadeem &amp; Hassan Amir</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

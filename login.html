@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitWise | Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">⚡ Unit<span>Wise</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="appliances.html">Appliances</a>
+      <a href="tips.html">Tips &amp; Bill Guide</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="active">Login</a>
+      <button class="theme-btn" id="themeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="card auth-box">
+
+        <div class="tabs">
+          <button class="tab active" id="loginTab">Login</button>
+          <button class="tab" id="registerTab">Register</button>
+        </div>
+
+        <!-- Login form -->
+        <form id="loginForm" novalidate>
+          <h2>Welcome back</h2>
+          <p class="note" style="margin:0 0 18px">Login to see your saved appliances.</p>
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail">
+            <span class="error" id="loginEmailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-box">
+              <input type="password" id="loginPassword">
+              <button type="button" class="show-btn" data-target="loginPassword">Show</button>
+            </div>
+            <span class="error" id="loginPasswordError"></span>
+          </div>
+          <button type="submit" class="btn" style="width:100%">Login</button>
+          <div class="success-msg" id="loginSuccess">Login successful! (frontend demo only)</div>
+        </form>
+
+        <!-- Register form -->
+        <form id="registerForm" class="hidden" novalidate>
+          <h2>Create account</h2>
+          <p class="note" style="margin:0 0 18px">It only takes a minute.</p>
+          <div class="form-group">
+            <label for="regName">Full name</label>
+            <input type="text" id="regName">
+            <span class="error" id="regNameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail">
+            <span class="error" id="regEmailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <div class="password-box">
+              <input type="password" id="regPassword">
+              <button type="button" class="show-btn" data-target="regPassword">Show</button>
+            </div>
+            <div class="strength"><div class="strength-bar" id="strengthBar"></div></div>
+            <span class="strength-text" id="strengthText"></span>
+            <span class="error" id="regPasswordError"></span>
+          </div>
+          <div class="form-group">
+            <label for="regConfirm">Confirm password</label>
+            <input type="password" id="regConfirm">
+            <span class="error" id="regConfirmError"></span>
+          </div>
+          <button type="submit" class="btn" style="width:100%">Register</button>
+          <div class="success-msg" id="registerSuccess">Account created! (frontend demo only)</div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>⚡ Unit<span>Wise</span> | Web Engineering Project, UCP | Mian Ahmad Nadeem &amp; Hassan Amir</p>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

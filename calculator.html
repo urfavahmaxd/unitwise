@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitWise | Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">⚡ Unit<span>Wise</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="calculator.html" class="active">Calculator</a>
+      <a href="appliances.html">Appliances</a>
+      <a href="tips.html">Tips &amp; Bill Guide</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <button class="theme-btn" id="themeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <div class="container">
+      <h1>Unit Calculator</h1>
+      <p>Add every appliance in your home to see your monthly units and bill.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container calc-layout">
+
+      <!-- Left side: form -->
+      <div class="card">
+        <h3 style="margin-bottom:15px">Add an appliance</h3>
+        <form id="applianceForm">
+          <div class="form-group">
+            <label for="applianceSelect">Appliance</label>
+            <select id="applianceSelect"></select>
+          </div>
+          <div class="form-group">
+            <label for="watts">Power (watts)</label>
+            <input type="number" id="watts">
+            <span class="error" id="wattsError"></span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="qty">Quantity</label>
+              <input type="number" id="qty" value="1">
+              <span class="error" id="qtyError"></span>
+            </div>
+            <div class="form-group">
+              <label for="hours">Hours per day</label>
+              <input type="number" id="hours" value="8" step="0.5">
+              <span class="error" id="hoursError"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn" style="width:100%">+ Add Appliance</button>
+        </form>
+      </div>
+
+      <!-- Right side: results -->
+      <div class="card">
+        <div class="summary">
+          <div>
+            <span>Monthly units</span>
+            <strong id="totalUnits">0</strong>
+          </div>
+          <div>
+            <span>Estimated bill</span>
+            <strong id="totalBill">Rs 0</strong>
+          </div>
+        </div>
+
+        <div class="meter">
+          <div class="meter-fill" id="meterFill"></div>
+          <div class="meter-mark"></div>
+        </div>
+        <div class="meter-labels">
+          <span>0</span>
+          <span style="margin-left:auto;margin-right:30%">200 units</span>
+          <span>300+</span>
+        </div>
+
+        <div class="status safe" id="status">Add appliances to see your status.</div>
+        <p class="saving-tip" id="savingTip"></p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Appliance</th>
+              <th>Qty</th>
+              <th>Hours</th>
+              <th>Units</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="applianceTable"></tbody>
+        </table>
+
+        <button class="btn btn-outline btn-small" id="clearBtn" style="margin-top:15px">Clear all</button>
+        <p class="note">Bill is an estimate using sample slab rates plus 18% GST. Your real bill can be different.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>⚡ Unit<span>Wise</span> | Web Engineering Project, UCP | Mian Ahmad Nadeem &amp; Hassan Amir</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

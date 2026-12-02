@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitWise | Tips and Bill Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">⚡ Unit<span>Wise</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="appliances.html">Appliances</a>
+      <a href="tips.html" class="active">Tips &amp; Bill Guide</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <button class="theme-btn" id="themeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <div class="container">
+      <h1>Tips &amp; Bill Guide</h1>
+      <p>Save units, understand your bill and plan your UPS backup.</p>
+    </div>
+  </div>
+
+  <!-- Tips slider -->
+  <section class="section">
+    <div class="container">
+      <div class="slider">
+        <div class="tip-icon" id="tipIcon"></div>
+        <h3 id="tipTitle"></h3>
+        <p id="tipText"></p>
+        <div class="slider-controls">
+          <button id="prevBtn">❮ Previous</button>
+          <span id="tipCounter"></span>
+          <button id="nextBtn">Next ❯</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container row">
+
+      <!-- Bill guide -->
+      <div>
+        <h2 style="margin-bottom:15px">What is on my bill?</h2>
+
+        <div class="acc-item">
+          <div class="acc-head">Units Consumed</div>
+          <div class="acc-body">The difference between this month's meter reading and last month's reading. Your whole bill depends on this number.</div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">FPA (Fuel Price Adjustment)</div>
+          <div class="acc-body">When the cost of fuel used to make electricity changes, the difference is added to or taken off your bill per unit. It is decided a few months later, which is why it shows up separately.</div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">GST (General Sales Tax)</div>
+          <div class="acc-body">A government tax charged as a percentage of your electricity cost. The more units you use, the more GST you pay.</div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">Electricity Duty</div>
+          <div class="acc-body">A small provincial tax worked out as a percentage of your energy charges.</div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">TV Fee</div>
+          <div class="acc-body">A small fixed fee for state television that has been collected through electricity bills.</div>
+        </div>
+        <div class="acc-item">
+          <div class="acc-head">Protected Consumer</div>
+          <div class="acc-body">Homes that stay under 200 units for several months in a row get lower rates. Going above 200 even once can remove this benefit, so it is worth watching closely.</div>
+        </div>
+      </div>
+
+      <!-- UPS calculator -->
+      <div>
+        <h2 style="margin-bottom:15px">UPS Backup Calculator</h2>
+        <div class="card">
+          <form id="upsForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="batteryAh">Battery size</label>
+                <select id="batteryAh">
+                  <option value="100">100 Ah</option>
+                  <option value="150" selected>150 Ah</option>
+                  <option value="200">200 Ah</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="batteryCount">Batteries</label>
+                <select id="batteryCount">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="load">Load connected (watts)</label>
+              <input type="number" id="load" placeholder="e.g. 3 fans + 4 bulbs = 273">
+              <span class="error" id="loadError"></span>
+            </div>
+            <button type="submit" class="btn" style="width:100%">Calculate Backup</button>
+          </form>
+          <div class="quick-result" id="upsResult" style="display:none">
+            <span>Expected backup time</span>
+            <strong id="backupTime"></strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>⚡ Unit<span>Wise</span> | Web Engineering Project, UCP | Mian Ahmad Nadeem &amp; Hassan Amir</p>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/tips.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitWise | Appliances</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">⚡ Unit<span>Wise</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="appliances.html" class="active">Appliances</a>
+      <a href="tips.html">Tips &amp; Bill Guide</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <button class="theme-btn" id="themeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <div class="container">
+      <h1>Appliance Library</h1>
+      <p>Check how much power common appliances use.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <input type="text" id="searchBox" placeholder="🔍 Search appliance, e.g. fan">
+        <button class="cat-btn active" data-category="All">All</button>
+        <button class="cat-btn" data-category="Cooling">Cooling</button>
+        <button class="cat-btn" data-category="Lighting">Lighting</button>
+        <button class="cat-btn" data-category="Kitchen">Kitchen</button>
+        <button class="cat-btn" data-category="Electronics">Electronics</button>
+        <button class="cat-btn" data-category="Other">Other</button>
+      </div>
+
+      <p class="note" id="resultCount" style="margin:0 0 15px"></p>
+      <div class="appliance-grid" id="applianceGrid"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>⚡ Unit<span>Wise</span> | Web Engineering Project, UCP | Mian Ahmad Nadeem &amp; Hassan Amir</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/appliances.js"></script>
+</body>
+</html>
